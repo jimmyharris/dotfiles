@@ -65,7 +65,7 @@ require("lazyload").on_vim_enter(function()
   local lsps = {
     "dockerls",
     "lua_ls",
-    "pyrefly",
+    "ty",
     "ruff",
     "terraformls",
   }
