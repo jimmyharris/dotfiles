@@ -27,8 +27,7 @@ require("lazyload").on_vim_enter(function()
     ---@param ctx InstallContext
     ---@param source ParsedPypiSource
     install = function(ctx, source)
-      -- Note that this implementation will always try to use uv and not fall back to default.
-      -- Uncomment the following for a default fallback.
+      -- Fall back to default installer if `uv` isn't in the path.
       if not utils.executable("uv") then
         return pypi.install(ctx, source)
       end
